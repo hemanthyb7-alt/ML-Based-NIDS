@@ -272,13 +272,13 @@ OVERVIEW_BODY = r'''
   <div class="grid">
     <div class="card"><div class="label">Session Packets</div><div class="value blue" id="sessionPackets">0</div><div class="muted" id="lastPacket">Waiting for packets</div></div>
     <div class="card"><div class="label">Live Packet Rate</div><div class="value" id="pps">0 /s</div><div class="muted" id="byteRate">0 B/s throughput</div></div>
-    <div class="card"><div class="label">Attacked Packets</div><div class="value red" id="attackPackets">0</div><div class="muted" id="dbAttacksMeta">Saved in DB: 0</div></div>
-    <div class="card"><div class="label">Attacked Targets</div><div class="value yellow" id="attackedTargets">0</div><div class="muted" id="alertCountMeta">0 security alert events</div></div>
+    <div class="card"><div class="label">Attack Packets</div><div class="value red" id="attackPackets">0</div><div class="muted" id="dbAttacksMeta">Saved in DB: 0</div></div>
+    <div class="card"><div class="label">Attacked Targets</div><div class="value yellow" id="attackedTargets">0</div><div class="muted" id="alertCountMeta">0 security alerts</div></div>
     <div class="card"><div class="label">Saved in SQLite DB</div><div class="value green" id="dbTotal">0</div><div class="muted" id="flowsMeta">0 active flows</div></div>
   </div>
 
-  <div class="section-head">
-    <span class="section-title">Traffic by Protocol (All Types)</span>
+  <div class="section-head" style="margin-top:22px">
+    <span class="section-title">📡 Traffic by Protocol (All Types)</span>
     <span class="muted" id="protoTotalMeta">0 packets classified</span>
   </div>
   <div class="grid-6">
@@ -290,15 +290,17 @@ OVERVIEW_BODY = r'''
     <div class="card"><div class="label">Other (IGMP/GRE/L2)</div><div class="value" id="protoOTHER">0</div><div class="muted" id="pctOTHER">0.0%</div></div>
   </div>
 
-  <div class="section-head">
-    <span class="section-title">Live Traffic &amp; Attack Rate Graphs (Separate Scales, Last 60s)</span>
-    <span class="muted">Hover over either chart for exact per-second values</span>
+  <div class="section-head" style="margin-top:22px">
+    <span class="section-title">📊 Live Traffic &amp; Attack Rate — Last 60 Seconds</span>
+    <span class="muted">Hover charts for exact per-second values</span>
   </div>
   <div class="charts-grid">
     <div class="card">
       <div class="chart-header">
-        <div class="legend"><span><span class="dot" style="background:#58b4ff"></span>Total Packets / sec</span></div>
-        <div class="muted" id="totalChartStats">Current: 0/s · Peak: 0/s</div>
+        <div class="legend">
+          <span><span class="dot" style="background:#58b4ff"></span>Total Packets / sec</span>
+        </div>
+        <div class="muted" id="totalChartStats">Current: 0/s · Avg: 0/s · Peak: 0/s</div>
       </div>
       <div class="chart-wrap">
         <canvas id="totalChart" class="chart"></canvas>
@@ -307,8 +309,10 @@ OVERVIEW_BODY = r'''
     </div>
     <div class="card">
       <div class="chart-header">
-        <div class="legend"><span><span class="dot" style="background:#ff6378"></span>Attacked Packets / sec</span></div>
-        <div class="muted" id="attackChartStats">Current: 0/s · Peak: 0/s</div>
+        <div class="legend">
+          <span><span class="dot" style="background:#ff6378"></span>Attack Packets / sec</span>
+        </div>
+        <div class="muted" id="attackChartStats">Current: 0/s · Avg: 0/s · Peak: 0/s</div>
       </div>
       <div class="chart-wrap">
         <canvas id="attackChart" class="chart"></canvas>
@@ -318,18 +322,33 @@ OVERVIEW_BODY = r'''
   </div>
 
   <div class="card" style="margin-top:16px">
-    <div class="label">Protocol Share Breakdown (All Observed Protocols)</div>
+    <div class="label" style="margin-bottom:8px">Protocol Share Breakdown</div>
     <div class="stack-bar" id="protoStack"></div>
     <div class="proto-rows" id="protoRows"><span class="muted">Waiting for traffic…</span></div>
   </div>
 
+  <div class="section-head" style="margin-top:22px">
+    <span class="section-title">🎯 Top Attacked IPs (Live — from current session)</span>
+    <span class="muted" id="topAttackedMeta">No attacks detected</span>
+  </div>
+  <div class="wrap" id="topAttackedWrap">
+    <table>
+      <thead><tr>
+        <th>Last Seen</th><th>Attacked IP (Target)</th><th>Attacker IP</th>
+        <th>Attack Type</th><th>Protocol</th><th>Severity</th>
+        <th>Attack Packets</th><th>Ports Hit</th>
+      </tr></thead>
+      <tbody id="topAttackedRows"><tr><td colspan="8" class="muted">No attacks detected yet — monitor is running</td></tr></tbody>
+    </table>
+  </div>
+
   <div class="quick-links">
     <a class="quick-card" href="/attacks">
-      <div><div style="font-weight:700;font-size:15px">🎯 View Attacked Information &amp; Alerts</div><div class="muted">Inspect target IPs, ports hit, attackers, and alert history</div></div>
+      <div><div style="font-weight:700;font-size:15px">🎯 Full Attacked Info &amp; Alert History</div><div class="muted">All target IPs, ports hit, attackers, SQLite alert log</div></div>
       <span class="blue" style="font-weight:700">Open →</span>
     </a>
     <a class="quick-card" href="/packets">
-      <div><div style="font-weight:700;font-size:15px">📦 Explore Saved Packets in Database</div><div class="muted">Filter TCP, UDP, ICMP, ICMPv6, ARP, Other, or Attacked Only</div></div>
+      <div><div style="font-weight:700;font-size:15px">📦 Packet Trace &amp; Database</div><div class="muted">Filter TCP · UDP · ICMP · ICMPv6 · ARP · Attack-only</div></div>
       <span class="blue" style="font-weight:700">Open →</span>
     </a>
   </div>
@@ -338,6 +357,7 @@ OVERVIEW_BODY = r'''
 OVERVIEW_JS = r'''
 let rateSeries=[];
 const hoverState={totalChart:-1, attackChart:-1};
+const PROTO_COLORS={TCP:'#58b4ff',UDP:'#49d6e8',ICMP:'#b388ff',ICMPv6:'#d1a8ff',ARP:'#f4d27d',OTHER:'#88a2c4',IGMP:'#5fe0b1'};
 
 function niceMax(v){
   if(v<=5) return 5;
@@ -354,8 +374,8 @@ function drawSingleChart(canvasId, series, field, strokeColor, fillTop, fillBott
   const canvas=el(canvasId);
   if(!canvas||!series.length) return;
   const rect=canvas.getBoundingClientRect();
-  const w=Math.max(260, Math.floor(rect.width));
-  const h=Math.max(180, Math.floor(rect.height));
+  const w=Math.max(280, Math.floor(rect.width));
+  const h=Math.max(200, Math.floor(rect.height));
   const dpr=window.devicePixelRatio||1;
   if(canvas.width!==Math.floor(w*dpr)||canvas.height!==Math.floor(h*dpr)){
     canvas.width=Math.floor(w*dpr); canvas.height=Math.floor(h*dpr);
@@ -364,7 +384,7 @@ function drawSingleChart(canvasId, series, field, strokeColor, fillTop, fillBott
   ctx.setTransform(dpr,0,0,dpr,0,0);
   ctx.clearRect(0,0,w,h);
 
-  const padL=48, padR=16, padT=14, padB=28;
+  const padL=52, padR=20, padT=18, padB=36;
   const gw=w-padL-padR, gh=h-padT-padB;
   const vals=series.map(d=>Number(d[field]||0));
   const maxVal=niceMax(Math.max(1,...vals));
@@ -373,29 +393,44 @@ function drawSingleChart(canvasId, series, field, strokeColor, fillTop, fillBott
   const cur=vals[vals.length-1]||0;
   text(statsId,'Current: '+cur+'/s · Avg: '+avg+'/s · Peak: '+peak+'/s');
 
-  ctx.font='11px system-ui, -apple-system, sans-serif';
+  /* Background */
+  ctx.fillStyle='#0c1829';
+  ctx.beginPath(); ctx.roundRect(padL-4, padT-4, gw+8, gh+8, 6); ctx.fill();
+
+  ctx.font='bold 11px system-ui,-apple-system,sans-serif';
   ctx.textBaseline='middle';
-  for(let i=0;i<=4;i++){
-    const y=padT+gh*(i/4);
-    const val=maxVal*(1-i/4);
-    ctx.strokeStyle=i===4?'#3a5277':'#21324d';
-    ctx.lineWidth=1;
+  /* Grid lines + Y labels */
+  const ticks=5;
+  for(let i=0;i<=ticks;i++){
+    const y=padT+gh*(i/ticks);
+    const val=maxVal*(1-i/ticks);
+    ctx.strokeStyle=i===ticks?'#3d5c88':'#1c2f4a';
+    ctx.lineWidth=i===ticks?1.5:1;
+    ctx.setLineDash(i===0?[]:[4,4]);
     ctx.beginPath(); ctx.moveTo(padL,y); ctx.lineTo(padL+gw,y); ctx.stroke();
-    ctx.fillStyle='#8ea4c2';
+    ctx.setLineDash([]);
+    ctx.fillStyle='#7a97ba';
     ctx.textAlign='right';
-    ctx.fillText(val>=10?Math.round(val):val.toFixed(1), padL-8, y);
+    ctx.fillText(val>=1000?(val/1000).toFixed(1)+'k':val>=10?Math.round(val):val.toFixed(1), padL-10, y);
   }
 
   const n=series.length;
   const xAt=i=>padL+(gw*(n>1?i/(n-1):0));
   const yAt=v=>padT+gh*(1-Math.min(1,Math.max(0,v/maxVal)));
 
-  ctx.fillStyle='#8ea4c2';
+  /* X-axis time labels */
+  ctx.fillStyle='#7a97ba';
   ctx.textBaseline='top';
+  ctx.font='10px system-ui,-apple-system,sans-serif';
   ctx.textAlign='center';
-  for(const idx of [0, Math.floor((n-1)*0.25), Math.floor((n-1)*0.5), Math.floor((n-1)*0.75), n-1]){
+  const xTicks=[0, Math.floor((n-1)*0.25), Math.floor((n-1)*0.5), Math.floor((n-1)*0.75), n-1];
+  for(const idx of xTicks){
     const ago=n-1-idx;
-    ctx.fillText(ago===0?'Now':'-'+ago+'s', Math.min(w-18, Math.max(padL+12, xAt(idx))), padT+gh+8);
+    const lbl=ago===0?'Now':('-'+ago+'s');
+    const xp=Math.min(w-padR-18, Math.max(padL+18, xAt(idx)));
+    ctx.fillText(lbl, xp, padT+gh+8);
+    ctx.strokeStyle='#1c2f4a'; ctx.lineWidth=1;
+    ctx.beginPath(); ctx.moveTo(xAt(idx),padT+gh); ctx.lineTo(xAt(idx),padT+gh+5); ctx.stroke();
   }
 
   const grad=ctx.createLinearGradient(0,padT,0,padT+gh);
@@ -476,7 +511,6 @@ window.addEventListener('resize', redrawAllCharts);
 function renderProtocols(counts){
   const stack=el('protoStack'), rows=el('protoRows');
   stack.replaceChildren(); rows.replaceChildren();
-  const colors={TCP:'#58b4ff',UDP:'#49d6e8',ICMP:'#b388ff',ICMPv6:'#d1a8ff',ARP:'#f4d27d',IGMP:'#5fe0b1'};
   const entries=Object.entries(counts||{}).filter(([,v])=>v>0).sort((a,b)=>b[1]-a[1]);
   const total=entries.reduce((a,[,v])=>a+v,0);
   text('protoTotalMeta', fmt(total)+' packets classified');
@@ -494,7 +528,7 @@ function renderProtocols(counts){
   }
   for(const [k,v] of entries){
     const pct=(v/total)*100;
-    const c=colors[k]||'#88a2c4';
+    const c=PROTO_COLORS[k]||'#88a2c4';
     const seg=document.createElement('div');
     seg.className='stack-seg'; seg.style.width=Math.max(0.8,pct)+'%'; seg.style.background=c;
     seg.title=k+': '+fmt(v)+' ('+pct.toFixed(1)+'%)';
@@ -510,6 +544,32 @@ function renderProtocols(counts){
     fill.style.width=Math.max(1,pct)+'%'; fill.style.background=c;
     track.appendChild(fill); row.appendChild(top); row.appendChild(track);
     rows.appendChild(row);
+  }
+}
+
+function renderTopAttacked(targets){
+  const tbody=el('topAttackedRows');
+  if(!tbody) return;
+  tbody.replaceChildren();
+  if(!targets||!targets.length){
+    const tr=document.createElement('tr'), td=document.createElement('td');
+    td.colSpan=8; td.textContent='No attacks detected yet — monitor is running'; td.className='muted';
+    tr.appendChild(td); tbody.appendChild(tr);
+    text('topAttackedMeta','No attacks detected');
+    return;
+  }
+  text('topAttackedMeta',targets.length+' unique attacker→target pair'+(targets.length>1?'s':'')+' detected');
+  for(const o of targets.slice(0,10)){
+    const tr=document.createElement('tr'); tr.className='attack-row';
+    cell(tr, o.last_seen, 'nowrap mono');
+    cell(tr, o.attacked_ip, 'nowrap mono red');
+    cell(tr, o.attacker_ip, 'nowrap mono yellow');
+    pillCell(tr, o.attack_type, 'alert');
+    pillCell(tr, o.protocol, 'proto');
+    pillCell(tr, o.severity, o.severity==='HIGH'?'alert':'warn');
+    cell(tr, fmt(o.packet_count), 'nowrap');
+    cell(tr, o.attacked_ports||'—', 'wrap-col mono');
+    tbody.appendChild(tr);
   }
 }
 
@@ -531,6 +591,7 @@ async function refresh(){
     text('dbTotal', fmt(s.db_total_packets));
     text('flowsMeta', fmt(s.active_flows)+' active flows · '+fmt(s.unique_flows)+' unique');
     renderProtocols(s.protocol_counts||{});
+    renderTopAttacked(d.attacked_targets||[]);
     rateSeries=d.rate_history||[];
     redrawAllCharts();
   }catch(e){
@@ -545,12 +606,28 @@ setInterval(refresh,1000);
 ATTACKS_BODY = r'''
   <div class="grid-4">
     <div class="card"><div class="label">Session Attack Packets</div><div class="value red" id="attackPackets">0</div><div class="muted">Flagged in current capture</div></div>
-    <div class="card"><div class="label">DB Attack Packets</div><div class="value red" id="dbAttackPackets">0</div><div class="muted">Persisted in packets.db</div></div>
+    <div class="card"><div class="label">DB Attack Events</div><div class="value red" id="dbAttackPackets">0</div><div class="muted">Persisted in packets.db</div></div>
     <div class="card"><div class="label">Attacked Targets</div><div class="value yellow" id="attackedTargets">0</div><div class="muted">Unique victim IPs in session</div></div>
     <div class="card"><div class="label">Security Alert Events</div><div class="value blue" id="alertCount">0</div><div class="muted" id="dbAlertMeta">Saved in SQLite attacks table</div></div>
   </div>
 
-  <div class="section-head">
+  <div class="section-head" style="margin-top:22px">
+    <span class="section-title">📈 Attack Protocol Breakdown</span>
+    <span class="muted" id="atkProtoMeta">No attacks recorded yet</span>
+  </div>
+  <div class="card">
+    <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-bottom:14px">
+      <div><div class="label">TCP Attacks</div><div class="value red" id="atkTCP">0</div></div>
+      <div><div class="label">UDP Attacks</div><div class="value cyan" id="atkUDP">0</div></div>
+      <div><div class="label">ICMP Attacks</div><div class="value purple" id="atkICMP">0</div></div>
+      <div><div class="label">ICMPv6 Attacks</div><div class="value purple" id="atkICMPv6">0</div></div>
+      <div><div class="label">ARP Attacks</div><div class="value yellow" id="atkARP">0</div></div>
+    </div>
+    <div class="label" style="margin-bottom:6px">Attack Distribution by Protocol</div>
+    <div class="stack-bar" id="atkProtoStack"><span style="font-size:11px;color:#9db0ca;padding:2px 8px">No attacks yet</span></div>
+  </div>
+
+  <div class="section-head" style="margin-top:22px">
     <span class="section-title">🎯 Attacked Information (Targets, Attackers &amp; Ports Hit)</span>
     <div class="toolbar">
       <button class="btn active" onclick="setProto('ALL',this)">All</button>
@@ -573,7 +650,7 @@ ATTACKS_BODY = r'''
     </table>
   </div>
 
-  <div class="section-head">
+  <div class="section-head" style="margin-top:22px">
     <span class="section-title">🚨 Security Alert History (SQLite attacks table)</span>
     <span class="muted">Includes current session &amp; previous saved alerts from packets.db</span>
   </div>
@@ -586,12 +663,21 @@ ATTACKS_BODY = r'''
       <tbody id="alertRows"><tr><td colspan="9">No alerts saved in database yet</td></tr></tbody>
     </table>
   </div>
+
+  <div class="notice" style="margin-top:20px">
+    <strong>🧪 Test Attack Simulation (run in another terminal):</strong><br>
+    <span style="color:#a0cfff">ICMP Flood:</span>&nbsp;&nbsp;<code style="background:#1a2942;padding:2px 7px;border-radius:4px;font-size:12px">sudo ping -f -c 200 &lt;TARGET_IP&gt;</code><br>
+    <span style="color:#a0cfff">TCP SYN Scan:</span>&nbsp;<code style="background:#1a2942;padding:2px 7px;border-radius:4px;font-size:12px">sudo nmap -sS --min-rate 500 -p 1-1000 &lt;TARGET_IP&gt;</code><br>
+    <span style="color:#a0cfff">UDP Scan:</span>&nbsp;&nbsp;&nbsp;&nbsp;<code style="background:#1a2942;padding:2px 7px;border-radius:4px;font-size:12px">sudo nmap -sU --min-rate 300 -p 1-200 &lt;TARGET_IP&gt;</code><br>
+    Replace &lt;TARGET_IP&gt; with the IP you want to test against. Results appear live above within seconds.
+  </div>
 '''
 
 ATTACKS_JS = r'''
 let protoFilter='ALL';
 let latestTargets=[];
 let latestAlerts=[];
+const ATK_PROTO_COLORS={TCP:'#ff6378',UDP:'#49d6e8',ICMP:'#b388ff',ICMPv6:'#d1a8ff',ARP:'#f4d27d'};
 
 function setProto(p, btn){
   protoFilter=p;
@@ -605,6 +691,37 @@ function matchesFilter(item, fields){
   const q=el('atkSearch').value.trim().toLowerCase();
   if(!q) return true;
   return fields.some(f=>String(item[f]||'').toLowerCase().includes(q));
+}
+
+function renderAtkProto(targets){
+  const counts={TCP:0,UDP:0,ICMP:0,ICMPv6:0,ARP:0};
+  for(const t of targets){
+    const p=String(t.protocol||'').toUpperCase();
+    if(p in counts) counts[p]+=t.packet_count||1;
+  }
+  for(const [k,v] of Object.entries(counts)){
+    text('atk'+k, fmt(v));
+  }
+  const total=Object.values(counts).reduce((a,b)=>a+b,0);
+  const stack=el('atkProtoStack');
+  stack.replaceChildren();
+  if(!total){
+    const sp=document.createElement('span');
+    sp.style.cssText='font-size:11px;color:#9db0ca;padding:2px 8px';
+    sp.textContent='No attacks yet'; stack.appendChild(sp);
+    text('atkProtoMeta','No attacks recorded yet');
+    return;
+  }
+  text('atkProtoMeta',fmt(total)+' attack packets across '+Object.values(counts).filter(v=>v>0).length+' protocol(s)');
+  for(const [k,v] of Object.entries(counts)){
+    if(!v) continue;
+    const pct=v/total*100;
+    const seg=document.createElement('div');
+    seg.className='stack-seg'; seg.style.width=Math.max(0.8,pct)+'%';
+    seg.style.background=ATK_PROTO_COLORS[k]||'#88a2c4';
+    seg.title=k+': '+fmt(v)+' pkts ('+pct.toFixed(1)+'%)';
+    stack.appendChild(seg);
+  }
 }
 
 function renderFiltered(){
@@ -669,6 +786,7 @@ async function refresh(){
     latestAlerts=d.attacks||[];
     text('attackedTargets', fmt(latestTargets.length));
     text('alertCount', fmt(latestAlerts.length));
+    renderAtkProto(latestTargets);
     renderFiltered();
   }catch(e){
     text('captureState','DASHBOARD ERROR');
@@ -687,7 +805,16 @@ PACKETS_BODY = r'''
     <div class="card"><div class="label">Logger Health</div><div class="value yellow" id="drops">0</div><div class="muted" id="dropsMeta">CSV drops: 0 · DB drops: 0</div></div>
   </div>
 
-  <div class="section-head">
+  <div class="card" style="margin-top:16px">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px">
+      <div class="label">Protocol Distribution (all packets in DB)</div>
+      <span class="muted" id="pktProtoMeta">—</span>
+    </div>
+    <div class="stack-bar" id="pktProtoStack"><span style="font-size:11px;color:#9db0ca;padding:2px 8px">Waiting…</span></div>
+    <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:12px" id="pktProtoLegend"></div>
+  </div>
+
+  <div class="section-head" style="margin-top:16px">
     <span class="section-title">📦 Captured Packet Trace (All Types Saved in Database)</span>
     <div class="toolbar">
       <button class="btn active" data-filter="ALL" onclick="setFilter('ALL', this)">All</button>
@@ -722,6 +849,7 @@ PACKETS_BODY = r'''
 PACKETS_JS = r'''
 let currentFilter='ALL';
 let paused=false;
+const PKT_PROTO_COLORS={TCP:'#58b4ff',UDP:'#49d6e8',ICMP:'#b388ff',ICMPv6:'#d1a8ff',ARP:'#f4d27d',OTHER:'#88a2c4'};
 
 function setFilter(f, btn){
   currentFilter=f;
@@ -736,6 +864,35 @@ function togglePause(){
   btn.textContent=paused?'Resume Live':'Pause Live';
   btn.classList.toggle('paused', paused);
   if(!paused) refresh(true);
+}
+
+function renderProtoBar(counts){
+  const stack=el('pktProtoStack'), legend=el('pktProtoLegend');
+  if(!stack||!legend) return;
+  const pmap=counts||{};
+  const otherSum=Object.entries(pmap).reduce((a,[k,v])=>['TCP','UDP','ICMP','ICMPv6','ARP'].includes(k)?a:a+v,0);
+  const entries=[['TCP',pmap.TCP||0],['UDP',pmap.UDP||0],['ICMP',pmap.ICMP||0],['ICMPv6',pmap.ICMPv6||0],['ARP',pmap.ARP||0],['OTHER',otherSum]].filter(([,v])=>v>0);
+  const total=entries.reduce((a,[,v])=>a+v,0);
+  if(!total){
+    stack.replaceChildren();
+    const sp=document.createElement('span'); sp.style.cssText='font-size:11px;color:#9db0ca;padding:2px 8px'; sp.textContent='Waiting…';
+    stack.appendChild(sp); legend.replaceChildren();
+    text('pktProtoMeta','—'); return;
+  }
+  text('pktProtoMeta',fmt(total)+' total packets');
+  stack.replaceChildren(); legend.replaceChildren();
+  for(const [k,v] of entries){
+    const pct=v/total*100;
+    const c=PKT_PROTO_COLORS[k]||'#88a2c4';
+    const seg=document.createElement('div');
+    seg.className='stack-seg'; seg.style.width=Math.max(0.5,pct)+'%'; seg.style.background=c;
+    seg.title=k+': '+fmt(v)+' ('+pct.toFixed(1)+'%)';
+    stack.appendChild(seg);
+    const sp=document.createElement('span');
+    sp.innerHTML='<span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:'+c+';margin-right:5px;vertical-align:middle"></span>'+
+      '<span style="color:#c9daef">'+k+'</span> <span style="color:#7a97ba">'+fmt(v)+' ('+pct.toFixed(1)+'%)</span>';
+    legend.appendChild(sp);
+  }
 }
 
 function renderPackets(items){
@@ -791,6 +948,7 @@ async function refresh(force){
     const drops=(s.dropped_log_rows||0)+(s.dropped_db_rows||0);
     text('drops', fmt(drops));
     text('dropsMeta', 'CSV drops: '+fmt(s.dropped_log_rows)+' · DB drops: '+fmt(s.dropped_db_rows));
+    renderProtoBar(s.protocol_counts||{});
     renderPackets(d.packets);
   }catch(e){
     text('captureState','DASHBOARD ERROR');
