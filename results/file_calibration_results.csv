@@ -1,0 +1,9 @@
+Test file,Calibration file,Training files,Test records,Calibration threshold,Calibration FPR (%),Default test FPR (%),Calibrated test FPR (%),Default attack recall (%),Calibrated attack recall (%),Unseen attack records,Calibrated unseen recall (%),ROC-AUC,Average precision
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,6,900,0.42,0.8333333333333334,1.2,5.2,66.0,66.25,400,66.25,0.89515,0.8662003891533951
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Friday-WorkingHours-Morning.pcap_ISCX.csv,6,1200,0.3333333333333333,1.0,0.33333333333333337,0.6666666666666667,5.833333333333333,6.666666666666667,600,6.666666666666667,0.637236111111111,0.6353424232706015
+Friday-WorkingHours-Morning.pcap_ISCX.csv,Monday-WorkingHours.pcap_ISCX.csv,6,702,0.32,0.8999999999999999,0.75,1.25,0.0,0.0,302,0.0,0.749987582781457,0.6671922154524133
+Monday-WorkingHours.pcap_ISCX.csv,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,6,1000,0.8333333333333334,1.0,0.3,0.0,,,0,,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,6,636,0.26,1.0,11.333333333333332,23.5,2.7777777777777777,5.555555555555555,36,5.555555555555555,0.7105092592592592,0.09388844857568492
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Tuesday-WorkingHours.pcap_ISCX.csv,6,721,0.4,1.0,0.25,0.75,1.557632398753894,3.115264797507788,321,3.115264797507788,0.9313239875389409,0.8621690695906177
+Tuesday-WorkingHours.pcap_ISCX.csv,Wednesday-workingHours.pcap_ISCX.csv,6,1717,0.30666666666666664,1.0,0.0,0.5555555555555556,34.883720930232556,36.352509179926564,817,36.352509179926564,0.9566666666666667,0.9393451191469272
+Wednesday-workingHours.pcap_ISCX.csv,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,6,2417,0.46,1.0,0.1,0.2,2.117148906139732,2.5405786873676783,1417,2.5405786873676783,0.8748228652081863,0.8792538318263425

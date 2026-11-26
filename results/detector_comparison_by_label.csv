@@ -1,0 +1,23 @@
+Test file,Label,Records,RF flagged (%),IF flagged (%),Combined flagged (%)
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,BENIGN,500,1.4000000000000001,9.6,11.0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,400,66.5,0.5,66.5
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,BENIGN,600,0.33333333333333337,0.33333333333333337,0.6666666666666667
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,600,5.833333333333333,0.0,5.833333333333333
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BENIGN,400,0.5,0.0,0.5
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,302,0.0,0.0,0.0
+Monday-WorkingHours.pcap_ISCX.csv,BENIGN,1000,0.5,0.0,0.5
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,BENIGN,600,11.333333333333332,0.16666666666666669,11.5
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,36,2.7777777777777777,11.11111111111111,13.88888888888889
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,BENIGN,400,0.25,0.25,0.5
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,200,3.0,0.0,3.0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,21,66.66666666666666,0.0,66.66666666666666
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,100,3.0,0.0,3.0
+Tuesday-WorkingHours.pcap_ISCX.csv,BENIGN,900,1.0,0.4444444444444444,1.4444444444444444
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-PATATOR,217,0.0,0.0,0.0
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-PATATOR,600,48.0,0.0,48.0
+Wednesday-workingHours.pcap_ISCX.csv,BENIGN,1000,0.1,2.6,2.7
+Wednesday-workingHours.pcap_ISCX.csv,DOS GOLDENEYE,506,12.450592885375494,0.0,12.450592885375494
+Wednesday-workingHours.pcap_ISCX.csv,DOS HULK,600,28.833333333333332,8.833333333333334,37.666666666666664
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWHTTPTEST,100,0.0,0.0,0.0
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWLORIS,200,9.0,0.0,9.0
+Wednesday-workingHours.pcap_ISCX.csv,HEARTBLEED,11,0.0,100.0,100.0

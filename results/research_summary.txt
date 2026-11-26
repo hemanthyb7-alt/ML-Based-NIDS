@@ -1,0 +1,41 @@
+=======================================================
+NIDS RESEARCH SUMMARY
+=======================================================
+
+1. BENIGN TRAFFIC DRIFT
+Features analysed: 78
+Maximum PSI: 0.5784
+Median PSI: 0.0397
+Features with PSI >= 0.10: 3
+Features with PSI >= 0.25: 3
+
+Top 10 features by PSI:
+                    Feature    PSI
+       min_seg_size_forward 0.5784
+      Fwd Packet Length Min 0.5349
+              Down/Up Ratio 0.4112
+     Init_Win_bytes_forward 0.0970
+        Average Packet Size 0.0778
+          Max Packet Length 0.0774
+              Flow Duration 0.0704
+Total Length of Fwd Packets 0.0696
+          Subflow Fwd Bytes 0.0696
+              Fwd IAT Total 0.0650
+
+2. CROSS-FILE TEST
+Test records: 2817
+Benign records: 1400
+Attack records: 1417
+Random Forest benign false-positive rate: 0.07%
+Combined benign false-positive rate: 6.57%
+Random Forest attack detection rate: 9.81%
+Combined attack detection rate: 19.90%
+
+3. DETECTION RATE BY LABEL
+Label                             Rows   RF flagged  Combined flagged
+BENIGN                            1400       0.07%            6.57%
+DOS GOLDENEYE                      506      14.03%           14.03%
+DOS HULK                           600       8.33%           25.50%
+DOS SLOWHTTPTEST                   100       0.00%            0.00%
+DOS SLOWLORIS                      200       9.00%           23.50%
+HEARTBLEED                          11       0.00%          100.00%

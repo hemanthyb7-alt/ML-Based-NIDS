@@ -1,0 +1,85 @@
+Test file,Actual label,Model,Seed,Records,Default_recall_pct,Calibrated_recall_pct,Unseen
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,Extra Trees,42,400,65.5,66.0,True
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,Extra Trees,123,400,61.25000000000001,15.75,True
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,Extra Trees,2026,400,52.0,16.5,True
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,Random Forest,42,400,66.0,66.25,True
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,Random Forest,123,400,65.5,65.5,True
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,Random Forest,2026,400,63.24999999999999,63.24999999999999,True
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,Extra Trees,42,600,0.6666666666666667,6.0,True
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,Extra Trees,123,600,0.33333333333333337,6.666666666666667,True
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,Extra Trees,2026,600,0.6666666666666667,6.0,True
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,Random Forest,42,600,5.833333333333333,6.666666666666667,True
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,Random Forest,123,600,5.0,7.000000000000001,True
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,Random Forest,2026,600,5.333333333333334,6.166666666666667,True
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,Extra Trees,42,302,0.0,0.0,True
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,Extra Trees,123,302,0.0,0.0,True
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,Extra Trees,2026,302,0.0,0.0,True
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,Random Forest,42,302,0.0,0.0,True
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,Random Forest,123,302,0.0,0.0,True
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,Random Forest,2026,302,0.0,0.0,True
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,Extra Trees,42,36,0.0,5.555555555555555,True
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,Extra Trees,123,36,0.0,0.0,True
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,Extra Trees,2026,36,0.0,0.0,True
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,Random Forest,42,36,2.7777777777777777,5.555555555555555,True
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,Random Forest,123,36,2.7777777777777777,11.11111111111111,True
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,Random Forest,2026,36,2.7777777777777777,2.7777777777777777,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,Extra Trees,42,200,0.0,0.5,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,Extra Trees,123,200,8.5,10.0,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,Extra Trees,2026,200,10.5,15.0,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,Random Forest,42,200,0.0,0.5,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,Random Forest,123,200,3.0,3.5000000000000004,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,Random Forest,2026,200,7.5,8.0,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,Extra Trees,42,21,19.047619047619047,33.33333333333333,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,Extra Trees,123,21,9.523809523809524,19.047619047619047,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,Extra Trees,2026,21,66.66666666666666,71.42857142857143,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,Random Forest,42,21,14.285714285714285,28.57142857142857,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,Random Forest,123,21,9.523809523809524,9.523809523809524,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,Random Forest,2026,21,14.285714285714285,23.809523809523807,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,Extra Trees,42,100,2.0,2.0,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,Extra Trees,123,100,16.0,20.0,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,Extra Trees,2026,100,9.0,13.0,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,Random Forest,42,100,2.0,3.0,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,Random Forest,123,100,10.0,10.0,True
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,Random Forest,2026,100,6.0,8.0,True
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-PATATOR,Extra Trees,42,217,0.0,0.0,True
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-PATATOR,Extra Trees,123,217,0.0,0.0,True
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-PATATOR,Extra Trees,2026,217,0.0,0.0,True
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-PATATOR,Random Forest,42,217,0.0,0.9216589861751152,True
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-PATATOR,Random Forest,123,217,0.0,0.9216589861751152,True
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-PATATOR,Random Forest,2026,217,0.0,0.0,True
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-PATATOR,Extra Trees,42,600,49.0,49.166666666666664,True
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-PATATOR,Extra Trees,123,600,51.5,51.5,True
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-PATATOR,Extra Trees,2026,600,52.0,51.5,True
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-PATATOR,Random Forest,42,600,47.5,49.166666666666664,True
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-PATATOR,Random Forest,123,600,51.33333333333333,52.0,True
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-PATATOR,Random Forest,2026,600,52.0,52.166666666666664,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS GOLDENEYE,Extra Trees,42,506,7.707509881422925,15.019762845849801,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS GOLDENEYE,Extra Trees,123,506,2.5691699604743086,2.5691699604743086,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS GOLDENEYE,Extra Trees,2026,506,43.873517786561266,44.07114624505929,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS GOLDENEYE,Random Forest,42,506,2.371541501976284,3.3596837944664033,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS GOLDENEYE,Random Forest,123,506,0.3952569169960474,1.5810276679841897,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS GOLDENEYE,Random Forest,2026,506,6.324110671936759,2.9644268774703555,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS HULK,Extra Trees,42,600,5.5,5.5,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS HULK,Extra Trees,123,600,0.16666666666666669,0.16666666666666669,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS HULK,Extra Trees,2026,600,0.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS HULK,Random Forest,42,600,0.0,0.16666666666666669,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS HULK,Random Forest,123,600,0.16666666666666669,0.16666666666666669,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS HULK,Random Forest,2026,600,0.6666666666666667,0.16666666666666669,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWHTTPTEST,Extra Trees,42,100,0.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWHTTPTEST,Extra Trees,123,100,0.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWHTTPTEST,Extra Trees,2026,100,0.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWHTTPTEST,Random Forest,42,100,0.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWHTTPTEST,Random Forest,123,100,0.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWHTTPTEST,Random Forest,2026,100,0.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWLORIS,Extra Trees,42,200,9.0,10.5,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWLORIS,Extra Trees,123,200,8.0,8.0,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWLORIS,Extra Trees,2026,200,8.0,8.0,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWLORIS,Random Forest,42,200,9.0,9.0,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWLORIS,Random Forest,123,200,8.0,8.0,True
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWLORIS,Random Forest,2026,200,8.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,HEARTBLEED,Extra Trees,42,11,0.0,9.090909090909092,True
+Wednesday-workingHours.pcap_ISCX.csv,HEARTBLEED,Extra Trees,123,11,0.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,HEARTBLEED,Extra Trees,2026,11,0.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,HEARTBLEED,Random Forest,42,11,0.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,HEARTBLEED,Random Forest,123,11,0.0,0.0,True
+Wednesday-workingHours.pcap_ISCX.csv,HEARTBLEED,Random Forest,2026,11,0.0,0.0,True

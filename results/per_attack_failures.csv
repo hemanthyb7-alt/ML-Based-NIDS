@@ -1,0 +1,23 @@
+Test file,Actual label,Traffic type,Training status,Records,RF detection %,Combined detection %
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,Attack,Unseen label,400,66.5,66.5
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,BENIGN,Benign,Benign,500,1.4000000000000001,11.0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,Attack,Unseen label,600,5.833333333333333,5.833333333333333
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,BENIGN,Benign,Benign,600,0.33333333333333337,0.6666666666666667
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,Attack,Unseen label,302,0.0,0.0
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BENIGN,Benign,Benign,400,0.5,0.5
+Monday-WorkingHours.pcap_ISCX.csv,BENIGN,Benign,Benign,1000,0.5,0.5
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,Attack,Unseen label,36,2.7777777777777777,13.88888888888889
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,BENIGN,Benign,Benign,600,11.333333333333332,11.5
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,Attack,Unseen label,200,3.0,3.0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,Attack,Unseen label,100,3.0,3.0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,Attack,Unseen label,21,66.66666666666666,66.66666666666666
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,BENIGN,Benign,Benign,400,0.25,0.5
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-PATATOR,Attack,Unseen label,217,0.0,0.0
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-PATATOR,Attack,Unseen label,600,48.0,48.0
+Tuesday-WorkingHours.pcap_ISCX.csv,BENIGN,Benign,Benign,900,1.0,1.4444444444444444
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWHTTPTEST,Attack,Unseen label,100,0.0,0.0
+Wednesday-workingHours.pcap_ISCX.csv,HEARTBLEED,Attack,Unseen label,11,0.0,100.0
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWLORIS,Attack,Unseen label,200,9.0,9.0
+Wednesday-workingHours.pcap_ISCX.csv,DOS GOLDENEYE,Attack,Unseen label,506,12.450592885375494,12.450592885375494
+Wednesday-workingHours.pcap_ISCX.csv,DOS HULK,Attack,Unseen label,600,28.833333333333332,37.666666666666664
+Wednesday-workingHours.pcap_ISCX.csv,BENIGN,Benign,Benign,1000,0.1,2.7

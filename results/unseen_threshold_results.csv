@@ -1,0 +1,22 @@
+Test file,Model,Unseen attack labels,Unseen attack records,Benign records,False-positive rate (%),Unseen attack recall (%),Precision on evaluated records (%)
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Random Forest default,DDOS,400,500,1.6,66.5,97.08029197080292
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Random Forest calibrated,DDOS,400,500,1.2,66.25,97.7859778597786
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Combined detector,DDOS,400,500,10.8,66.25,83.07210031347962
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Random Forest default,PORTSCAN,600,600,0.33333333333333337,5.833333333333333,94.5945945945946
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Random Forest calibrated,PORTSCAN,600,600,0.33333333333333337,0.0,0.0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Combined detector,PORTSCAN,600,600,0.6666666666666667,0.0,0.0
+Friday-WorkingHours-Morning.pcap_ISCX.csv,Random Forest default,BOT,302,400,0.75,0.0,0.0
+Friday-WorkingHours-Morning.pcap_ISCX.csv,Random Forest calibrated,BOT,302,400,0.75,0.0,0.0
+Friday-WorkingHours-Morning.pcap_ISCX.csv,Combined detector,BOT,302,400,0.75,0.0,0.0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Random Forest default,INFILTRATION,36,600,11.333333333333332,2.7777777777777777,1.4492753623188406
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Random Forest calibrated,INFILTRATION,36,600,10.333333333333334,0.0,0.0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Combined detector,INFILTRATION,36,600,10.666666666666668,19.444444444444446,9.859154929577464
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Random Forest default,"WEB ATTACK � BRUTE FORCE, WEB ATTACK � SQL INJECTION, WEB ATTACK � XSS",321,400,0.25,7.165109034267912,95.83333333333334
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Random Forest calibrated,"WEB ATTACK � BRUTE FORCE, WEB ATTACK � SQL INJECTION, WEB ATTACK � XSS",321,400,0.25,6.230529595015576,95.23809523809523
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Combined detector,"WEB ATTACK � BRUTE FORCE, WEB ATTACK � SQL INJECTION, WEB ATTACK � XSS",321,400,0.75,6.230529595015576,86.95652173913044
+Tuesday-WorkingHours.pcap_ISCX.csv,Random Forest default,"FTP-PATATOR, SSH-PATATOR",817,900,1.0,35.25091799265606,96.96969696969697
+Tuesday-WorkingHours.pcap_ISCX.csv,Random Forest calibrated,"FTP-PATATOR, SSH-PATATOR",817,900,0.4444444444444444,7.711138310893513,94.02985074626866
+Tuesday-WorkingHours.pcap_ISCX.csv,Combined detector,"FTP-PATATOR, SSH-PATATOR",817,900,1.4444444444444444,7.711138310893513,82.89473684210526
+Wednesday-workingHours.pcap_ISCX.csv,Random Forest default,"DOS GOLDENEYE, DOS HULK, DOS SLOWHTTPTEST, DOS SLOWLORIS, HEARTBLEED",1417,1000,0.1,18.560338743824982,99.62121212121212
+Wednesday-workingHours.pcap_ISCX.csv,Random Forest calibrated,"DOS GOLDENEYE, DOS HULK, DOS SLOWHTTPTEST, DOS SLOWLORIS, HEARTBLEED",1417,1000,0.1,20.677487649964714,99.65986394557824
+Wednesday-workingHours.pcap_ISCX.csv,Combined detector,"DOS GOLDENEYE, DOS HULK, DOS SLOWHTTPTEST, DOS SLOWLORIS, HEARTBLEED",1417,1000,2.7,25.12350035285815,92.95039164490862

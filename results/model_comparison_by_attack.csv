@@ -1,0 +1,45 @@
+Test file,Actual label,Model,Records,Default detection (%),Calibrated detection (%)
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,BENIGN,Extra Trees,500,1.0,2.4
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,BENIGN,Random Forest,500,1.2,5.2
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,Extra Trees,400,65.5,66.0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,Random Forest,400,66.0,66.25
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,BENIGN,Extra Trees,600,0.5,0.5
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,BENIGN,Random Forest,600,0.33333333333333337,0.6666666666666667
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,Extra Trees,600,0.6666666666666667,6.0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,Random Forest,600,5.833333333333333,6.666666666666667
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BENIGN,Extra Trees,400,0.75,0.75
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BENIGN,Random Forest,400,0.75,1.25
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,Extra Trees,302,0.0,0.0
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,Random Forest,302,0.0,0.0
+Monday-WorkingHours.pcap_ISCX.csv,BENIGN,Extra Trees,1000,1.0999999999999999,0.0
+Monday-WorkingHours.pcap_ISCX.csv,BENIGN,Random Forest,1000,0.3,0.0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,BENIGN,Extra Trees,600,23.0,24.333333333333336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,BENIGN,Random Forest,600,11.333333333333332,23.5
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,Extra Trees,36,0.0,5.555555555555555
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,Random Forest,36,2.7777777777777777,5.555555555555555
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,BENIGN,Extra Trees,400,0.5,0.5
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,BENIGN,Random Forest,400,0.25,0.75
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,Extra Trees,200,0.0,0.5
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,Random Forest,200,0.0,0.5
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,Extra Trees,21,19.047619047619047,33.33333333333333
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,Random Forest,21,14.285714285714285,28.57142857142857
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,Extra Trees,100,2.0,2.0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,Random Forest,100,2.0,3.0
+Tuesday-WorkingHours.pcap_ISCX.csv,BENIGN,Extra Trees,900,0.4444444444444444,0.7777777777777778
+Tuesday-WorkingHours.pcap_ISCX.csv,BENIGN,Random Forest,900,0.0,0.5555555555555556
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-PATATOR,Extra Trees,217,0.0,0.0
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-PATATOR,Random Forest,217,0.0,0.9216589861751152
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-PATATOR,Extra Trees,600,49.0,49.166666666666664
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-PATATOR,Random Forest,600,47.5,49.166666666666664
+Wednesday-workingHours.pcap_ISCX.csv,BENIGN,Extra Trees,1000,0.8,1.2
+Wednesday-workingHours.pcap_ISCX.csv,BENIGN,Random Forest,1000,0.1,0.2
+Wednesday-workingHours.pcap_ISCX.csv,DOS GOLDENEYE,Extra Trees,506,7.707509881422925,15.019762845849801
+Wednesday-workingHours.pcap_ISCX.csv,DOS GOLDENEYE,Random Forest,506,2.371541501976284,3.3596837944664033
+Wednesday-workingHours.pcap_ISCX.csv,DOS HULK,Extra Trees,600,5.5,5.5
+Wednesday-workingHours.pcap_ISCX.csv,DOS HULK,Random Forest,600,0.0,0.16666666666666669
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWHTTPTEST,Extra Trees,100,0.0,0.0
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWHTTPTEST,Random Forest,100,0.0,0.0
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWLORIS,Extra Trees,200,9.0,10.5
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWLORIS,Random Forest,200,9.0,9.0
+Wednesday-workingHours.pcap_ISCX.csv,HEARTBLEED,Extra Trees,11,0.0,9.090909090909092
+Wednesday-workingHours.pcap_ISCX.csv,HEARTBLEED,Random Forest,11,0.0,0.0

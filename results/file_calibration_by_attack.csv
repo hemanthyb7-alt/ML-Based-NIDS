@@ -1,0 +1,23 @@
+Test file,Actual label,Traffic type,Unseen attack label,Records,Default flagged (%),Calibrated flagged (%)
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,BENIGN,Benign,False,500,1.2,5.2
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDOS,Attack,True,400,66.0,66.25
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,BENIGN,Benign,False,600,0.33333333333333337,0.6666666666666667
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PORTSCAN,Attack,True,600,5.833333333333333,6.666666666666667
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BENIGN,Benign,False,400,0.75,1.25
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BOT,Attack,True,302,0.0,0.0
+Monday-WorkingHours.pcap_ISCX.csv,BENIGN,Benign,False,1000,0.3,0.0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,BENIGN,Benign,False,600,11.333333333333332,23.5
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,INFILTRATION,Attack,True,36,2.7777777777777777,5.555555555555555
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,BENIGN,Benign,False,400,0.25,0.75
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � BRUTE FORCE,Attack,True,200,0.0,0.5
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � SQL INJECTION,Attack,True,21,14.285714285714285,28.57142857142857
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,WEB ATTACK � XSS,Attack,True,100,2.0,3.0
+Tuesday-WorkingHours.pcap_ISCX.csv,BENIGN,Benign,False,900,0.0,0.5555555555555556
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-PATATOR,Attack,True,217,0.0,0.9216589861751152
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-PATATOR,Attack,True,600,47.5,49.166666666666664
+Wednesday-workingHours.pcap_ISCX.csv,BENIGN,Benign,False,1000,0.1,0.2
+Wednesday-workingHours.pcap_ISCX.csv,DOS GOLDENEYE,Attack,True,506,2.371541501976284,3.3596837944664033
+Wednesday-workingHours.pcap_ISCX.csv,DOS HULK,Attack,True,600,0.0,0.16666666666666669
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWHTTPTEST,Attack,True,100,0.0,0.0
+Wednesday-workingHours.pcap_ISCX.csv,DOS SLOWLORIS,Attack,True,200,9.0,9.0
+Wednesday-workingHours.pcap_ISCX.csv,HEARTBLEED,Attack,True,11,0.0,0.0

@@ -1,0 +1,17 @@
+Test file,Model,Records,Attack prevalence (%),ROC-AUC,Average precision
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Random Forest,900,44.44444444444444,0.9026725,0.8679260241661596
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Isolation Forest,900,44.44444444444444,0.6646,0.521736839774875
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Random Forest,1200,50.0,0.8885791666666667,0.8092361500299345
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Isolation Forest,1200,50.0,0.47700833333333326,0.4487973878326813
+Friday-WorkingHours-Morning.pcap_ISCX.csv,Random Forest,702,43.01994301994302,0.762475165562914,0.677844329271824
+Friday-WorkingHours-Morning.pcap_ISCX.csv,Isolation Forest,702,43.01994301994302,0.5766142384105961,0.46833068819560586
+Monday-WorkingHours.pcap_ISCX.csv,Random Forest,1000,0.0,,
+Monday-WorkingHours.pcap_ISCX.csv,Isolation Forest,1000,0.0,,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Random Forest,636,5.660377358490567,0.6780555555555556,0.08287748829046668
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Isolation Forest,636,5.660377358490567,0.9405555555555555,0.6696215124128045
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Random Forest,721,44.521497919556175,0.9269704049844236,0.8737636598708081
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Isolation Forest,721,44.521497919556175,0.7127492211838007,0.6124112387797642
+Tuesday-WorkingHours.pcap_ISCX.csv,Random Forest,1717,47.582993593477,0.8709030327757379,0.8490094801414353
+Tuesday-WorkingHours.pcap_ISCX.csv,Isolation Forest,1717,47.582993593477,0.6742642458860328,0.5540254551021715
+Wednesday-workingHours.pcap_ISCX.csv,Random Forest,2417,58.62639635912288,0.9491072688779113,0.9579365240419468
+Wednesday-workingHours.pcap_ISCX.csv,Isolation Forest,2417,58.62639635912288,0.8041524347212421,0.793723180520965

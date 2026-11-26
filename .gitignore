@@ -1,0 +1,24 @@
+venv/
+__pycache__/
+*.pyc
+*.swp
+.env
+data/raw/
+*.pcap
+*.pcapng
+# Live network capture data and databases
+results/live/packets.db
+results/live/packets.db-shm
+results/live/packets.db-wal
+results/live/packet_trace.csv
+results/live/live_flows.csv
+results/live/live_flows.backup.csv
+results/live/live_candidate_predictions.csv
+results/live/live_features_candidate_units.csv
+results/live/live_features_model_units.csv
+results/live/feature_mapping_audit.csv
+results/live/feature_range_check.csv
+
+# Backup source files
+*.backup
+*.before_multiseed
