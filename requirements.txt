@@ -1,0 +1,6 @@
+joblib
+matplotlib
+numpy
+pandas
+scapy
+scikit-learn
